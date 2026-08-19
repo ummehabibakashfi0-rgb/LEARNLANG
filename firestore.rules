@@ -1,0 +1,14 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // WARNING: This is Firebase's default "test mode" rule set. It allows
+    // ANY client — authenticated or not — to read and write every document
+    // in this database until the cutoff date below. It is meant only for
+    // early prototyping. Replace with per-collection rules scoped to
+    // request.auth before storing real user data or going to production.
+    match /{document=**} {
+      allow read, write: if
+          request.time < timestamp.date(2026, 9, 19);
+    }
+  }
+}

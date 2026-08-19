@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "411672521893",
+    "project_id": "language-learning-ai-fd703",
+    "storage_bucket": "language-learning-ai-fd703.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:411672521893:android:3ce5b276b71e7f549bb14c",
+        "android_client_info": {
+          "package_name": "com.example.ai_language_tutor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnwkH4DWcNZiqY4_n7-rh4cQLdRckJRKs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
