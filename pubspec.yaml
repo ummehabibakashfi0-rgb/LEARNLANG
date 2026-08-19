@@ -45,6 +45,12 @@ dependencies:
   # Loads secrets (e.g. GEMINI_API_KEY) from the git-ignored .env file
   flutter_dotenv: ^5.1.0
 
+  # State management
+  provider: ^6.1.2
+
+  # Relative timestamp formatting
+  intl: ^0.19.0
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
